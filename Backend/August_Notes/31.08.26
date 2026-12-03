@@ -1,0 +1,175 @@
+Array - a collection of multiple elements of same datatype with the fixed array size stored in index(address - starts with 0)
+length == 1
+
+public class ArrayExample {
+    public static void main(String[] args) {
+
+        // 1. Declare and initialize an array with fixed values
+
+        String[] cars = {"Volvo", "BMW", "Ford", "Mazda"}; //
+
+        // 2. Access elements using a zero-based index (0 is the first item)
+
+        System.out.println("First car: " + cars[0]); // Output: Volvo
+
+        // 3. Modify an element
+
+        cars[2] = "Tesla"; // Changes "Ford" to "Tesla"
+
+        // 4. Find the length of the array
+
+        System.out.println("Array size: " + cars.length); // Output: 4
+
+        // 5. Loop through the array using a traditional for loop
+
+        System.out.println("\n--- Loop using traditional for loop ---");
+        for (int i = 0; i < cars.length; i++) { //
+            System.out.println("Index " + i + ": " + cars[i]);
+        }
+
+        // 6. Loop through the array using an enhanced for-each loop
+
+        System.out.println("\n--- Loop using for-each loop ---");
+        for (String car : cars) { //
+            System.out.println(car);
+        }
+    }
+}
+
+
+Before to store values we have to create different variables for storing each value in differnt memory
+eg:
+int a=9;
+int b=8;
+int c=3;
+
+Requires more memory to store each to retify this problem array concept was introduced 
+Stores multiple elements of same datatype elements[]
+eg:
+ int[] num ={23,34,56,74,67};
+
+ public class Student {
+ public static void main(String args[]){
+  //index value store 0=>11,1=>29,2=>37,3=>84,4=>45
+  //fixed size array
+ int [] num={11,29,37,84,45};  //capacity of array is 5
+  //length of array
+  System.out.println("Length of array: "+num.length);
+
+  //accessing array elements -->num[0],num[1] -- like this otherwise it will print the address of th eelement stored in a array
+
+  System.out.println("Element at index 0: "+num[0]);  //index based only we can access the array
+  System.out.println("Element at index 1: "+num[1]);
+  System.out.println("Element at index 2: "+num[2]);
+  System.out.println("Element at index 3: "+num[3]);
+  System.out.println("Element at index 4: "+num[4]);
+}
+}
+O/P:
+Length of array: 5
+Element at index 0: 11
+Element at index 1: 29
+Element at index 2: 37
+Element at index 3: 84
+Element at index 4: 45
+
+
+To find the size of the array --- variable.length
+public class Student {
+ public static void main(String args[]){
+  
+ int [] num={11,29,37,84,45}; 
+ System.out.println("Length:"+num.length);
+  
+}
+}
+O/P:
+Length:5
+
+
+To see the length of the string we need to  use ()
+
+public class Student {
+ public static void main(String args[]){
+  
+ String name="John";
+ System.out.println("Length:"+name.length());
+  
+}
+}
+
+O/P:
+Length:4
+
+String Array stored multiple elements no need to use() Use double quotes because it stores th estring value 
+
+public class Student {
+ public static void main(String args[]){
+  
+ String[] name={"John","Smith","David","Peter","Mary","Jane"};
+ System.out.println("Length:"+name.length);
+  
+}
+}
+
+O/P:
+Length:6
+
+Array can be used for any type of datatypes --- char,string int etc..
+
+
+Particular access in array string
+public class Student {
+ public static void main(String args[]){
+               //{0,1,2,3,4,5}
+ String[] name={"John","Smith","David","Peter","Mary","Jane"};
+ System.out.println("Name:"+name[4]);
+  
+}
+}
+O/P:
+Name:Mary
+
+Creatig memory using new keyword and assingning to the variable
+public class Student {
+ public static void main(String args[]){
+
+  //new -----> keyword is used to create/allocate memory.
+  // Assigning to th evariable num an array of integers of size 4.
+  //inside num we can store the 4 values of integer type. 
+
+  int [] num = new int[4];
+  System.out.println(num[0]);
+
+  //if not any value is stored in th eparticular index of the array then it will print the default value of that data type. here
+  //  int -->0,
+  // char --> '\u0000',
+  // boolean --> false, 
+  // double --> 0.0, 
+  // String --> null
+
+}
+}
+
+O/P:
+0
+
+Allocating to the memory-- address in each array -- storing and print th eparticular index value
+
+ public class Student {
+ public static void main(String args[]){
+  
+  int [] num = new int[4];
+  num[0] = 10;
+  num[1] = 20;
+  num[2] = 30;
+  num[3] = 40;
+  System.out.println(num[3]);
+  
+}
+}
+O/P:
+40
+
+
+Task use for diff datatypes in array

@@ -1,0 +1,151 @@
+OOPs:
+  Object oriented programming Language 
+  Java relieves heavily on OOP to create reusable,maintainable and modular software
+  All languages has its own oops concept slightly differ by their syntax
+
+  Foundational Building Blocks
+    1.Class -- user defined template or blue print that outlines the attributes (data) and behaviour(methods)
+              It is doesnt occupies space
+    2.Object -- Access the method and variable(which is present inside the class) with a distinct identity in memory.
+                It is physical or logical instance of a class(usinh new Keyword)
+
+Concept understanding
+    Need to create class -- inside that create variables,create objects(access the variables and methods) and methods
+
+
+    4 --> Pillars of OOP
+       1.Inheritance
+       2.Encapsulation
+       3.Abstraction
+       4.Polymorphism
+
+    Encapsulation 🔒
+👉 Data-va protect pannradhu
+Example: private variables + get/set methods.
+
+    Inheritance 👨‍👦
+👉 Oru class-oda properties/methods-ah innoru class use pannradhu
+Example: Dog extends Animal
+
+    Polymorphism 🔄
+👉 Same method name, different behaviour
+Example: sound() → Dog "Bark", Cat "Meow"
+
+    Abstraction 🎭
+👉 Thevaiyana details mattum show panni, internal details hide pannradhu
+Example: Car drive pannumbodhu engine inside epdi work aaguthu nu namakku theriyanum avasiyam illa.
+🧠 Super easy memory trick:
+
+E I P A
+
+🔒 Encapsulation → Protect
+👨‍👦 Inheritance → Reuse
+🔄 Polymorphism → Many forms
+🎭 Abstraction → Hide
+
+
+Inheritance  --- communitate between one class to another class
+                 Inheritance introduced mainly to avoid code duplication and reuse existing code.
+                 It is a mechanism by which one class (subclasschild) acquires the properties(variables) and behaviour(methods) of another class (superclassparent) using extends keyword.
+                 Access the methods& variables from another class using extends keywords  -- can avoid duplication of the code(reusability)
+
+
+    Suppose without Inheritance
+         eg:
+            class Animal {
+                void eat() {
+                    System.out.println("Eating");
+                }
+            }
+        Without inheritance, we have to write again:
+
+                class Dog {
+                void eat() {
+                    System.out.println("Eating");
+                }
+            }
+
+        With inheritance --- Now Dog automatically gets eat() from Animal
+
+                    class Animal {
+                void eat() {
+                    System.out.println("Eating");
+                }
+            }
+
+            class Dog extends Animal {
+                void bark() {
+                    System.out.println("Barking");
+                }
+            }
+
+
+
+
+Java doesnot support Multiple Inheritance  but can be achieved by Interface
+ 
+
+1. Single Inheritance
+
+One Parent → One Child
+
+Animal
+  ↓
+ Dog
+class Dog extends Animal { }
+
+
+2. Multilevel Inheritance
+
+Grandparent → Parent → Child
+
+Animal
+  ↓
+Dog
+  ↓
+Puppy
+class Dog extends Animal { }
+class Puppy extends Dog { }
+
+
+3. Hierarchical Inheritance
+
+One Parent → Multiple Children
+
+       Animal
+       /    \
+     Dog    Cat
+class Dog extends Animal { }
+class Cat extends Animal { }
+
+
+
+4. Multiple Inheritance ❌ (with classes)
+
+Multiple Parents → One Child
+
+Animal    Bird
+   \       /
+      Dog
+
+Java does NOT support multiple inheritance using classes because it can create ambiguity.
+
+But Java supports it using interfaces.
+
+
+
+5. Hybrid Inheritance
+
+Combination of multiple inheritance types.
+
+Java doesn't support hybrid inheritance directly using classes, but it can be achieved using interfaces.
+
+🧠 Easy memory:
+
+S → M → H → Multiple → Hybrid
+
+Single = 1 → 1
+Multilevel = chain ⛓️
+Hierarchical = 1 → many
+Multiple = many → 1 ❌ classes
+Hybrid = combination 🔀

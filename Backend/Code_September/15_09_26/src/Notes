@@ -1,0 +1,18 @@
+Constructor :
+   A special block of code(method) that is automatically called when  a new object class is created
+   (Vishva.java and DemoMain.java)
+
+Key Rules of Constructor:
+1. Constructor name must be same as class name.
+2. Constructor does not have any return type,not even void.
+3.Automatic Invocation : 
+   Constructor is automatically invoked when an you use the new keyword to create an object of the class.
+4.No Modifiers :
+   Constructor cannot be declared as static, final, synchronized, or abstract.
+
+
+
+Parameterized Constructor:
+    A special type of constructor that accepts one or more parameters.
+ Parameter -- inside the bracket
+  Parameterized Constructor --- constructor contains one or more parameters.

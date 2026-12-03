@@ -1,0 +1,45 @@
+Based on parameters the method executes -- Method Overloading
+
+Runtime polymorphism --> Method Overriding
+
+Runtime Polymorphism
+
+Same method name, but object based on which method will run.
+
+class Animal {
+    void sound() {
+        System.out.println("Animal sound");
+    }
+}
+
+class Dog extends Animal {
+    void sound() {
+        System.out.println("Dog bark");
+    }
+}
+
+Now:
+
+Animal obj = new Dog();
+obj.sound();
+
+Output:
+
+Dog bark
+Why?
+
+obj type → Animal
+But actual object → Dog
+
+So Java runtime-la Dog-oda sound() run pannum.
+
+👉 Simple definition:
+
+Runtime Polymorphism = Parent reference + Child object + Overridden method.
+
+Dog object irundha → Dog method run aagum.
+
+
+Runtime polymorphism happens when a subclass provides a specific implementation of an existing superclass method.The JVM resolves which method to invoke during execution based on the actual object via Dynamic Method Dispatch.
+
+Runtime Resolution: When the code executes, the Java Virtual Machine (JVM) looks at the actual allocated object in memory (new Dog() or new Cat()) and calls the corresponding overridden version.

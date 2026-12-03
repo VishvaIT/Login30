@@ -1,0 +1,44 @@
+Without void ===> a method should return a value of the specified type. The return type must be declared in the method signature, and the method must include a return statement that provides a value of that type. 
+For example, if a method is declared to return an integer, it must include a return statement that returns an integer value.
+
+
+public class Teacher {
+   public static void main(String args[]){
+     Student obj=new Student();
+        obj.display();
+        //call inside the print -- return type of data() is int so we can call it inside the print statement
+        System.out.println("Values : "+obj.data());
+        
+   }
+}
+
+public class Student {
+ int sum=153;
+ public void display(){
+    System.out.println("Display method...");
+ }
+ public int data(){
+    return sum;
+ }
+}
+
+O/P:
+Display method...
+Values : 153    
+
+return type
+  Parameter ---- passing the value inside the method
+
+one class
+
+  public void display(int a){
+    System.out.println("Display method with parameter : "+ a);
+  }
+
+Another class
+  obj.display(100);
+
+
+o/p:
+Display method with parameter : 100
+

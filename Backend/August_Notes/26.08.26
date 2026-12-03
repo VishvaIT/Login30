@@ -1,0 +1,339 @@
+To check multiple condition -- else if
+Particular choosing from 1 to 10 --- switch case (braek,continue,default)
+
+
+while loop -- cylcing process -- run until the condition becomes true
+        public class Student {
+        public static void main(String args[]){
+        int num=5;
+        while(num>0){
+            System.out.println(num);  
+            num--;
+        }
+        }
+        }
+  O/P:
+    5
+    4
+    3
+    2
+    1
+
+
+Do-while ----> at once the condition will be printed(executed)even the condition fails
+
+public class Student {
+ public static void main(String args[]){
+  int num=4;
+  do {
+    System.out.println(num);
+  } while (num>5);
+  }
+}
+O/P:
+4
+
+
+while --- checks condition first and execute
+do -while ---- execute once and then checks the condition
+
+
+for loop -- an entry-controlled control flow statement used to execute  block of code repeatedly. 
+Can also used for index based access -- inside intial i and final can be declared based on index (ourselves)
+
+
+public class Student {
+ public static void main(String args[]){
+  int num=5;
+  for(int i=0;i<=num;i++){     //post-increment
+    System.out.println("Hello World");
+  }
+ 
+
+}
+
+}
+
+O/P:
+Hello World
+Hello World
+Hello World
+Hello World
+Hello World
+Hello World
+
+
+can initialize inside for loop also
+public class Student {
+ public static void main(String args[]){
+  int num;
+  for(num=5;num<=10;num++){
+    System.out.println("Heyyy");
+  }
+ 
+
+}
+
+}
+O/P:
+Heyyy
+Heyyy
+Heyyy
+Heyyy
+Heyyy
+Heyyy
+
+Any Datatypes can be used inside the for loop
+public class Student {
+ public static void main(String args[]){
+  char wo;
+  for(wo='a';wo<='z';wo++){
+    System.out.println(wo);
+  }
+ 
+
+}
+
+}
+
+O/P:
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+
+ASCII Values
+ASCII value of 'a' is 97 and 'z' is 122. The code will print all the lowercase letters from 'a' to 'z' in the console.
+
+sPECIAL CHARACTERS == 91 TO 96
+
+'ASCII value of 'A' is 65 and 'Z' is 90. If you want to print all the uppercase letters from 'A' to 'Z', you can modify the code as follows:
+
+Special Symbols and numbers can also be printed using their ASCII values. For example, to print all the digits from '0' to '9', you can use the following code:
+
+public class Student {
+ public static void main(String args[]){
+  char digit;
+  for(digit='0';digit<='9';digit++){
+    System.out.println(digit);
+  }
+ }
+}
+
+
+000 = (Null character)
+001 = (Start of Heading)
+002 = (Start of Text)
+003 = (End of Text)
+004 = (End of Transmission)
+005 = (Enquiry)
+006 = (Acknowledge)
+007 = (Bell / Beep)
+008 = (Backspace)
+009 = (Horizontal Tab)
+010 = (Line Feed / New Line)
+011 = (Vertical Tab)
+012 = (Form Feed / New Page)
+013 = (Carriage Return)
+014 = (Shift Out)
+015 = (Shift In)
+016 = (Data Link Escape)
+017 = (Device Control 1 / XON)
+018 = (Device Control 2)
+019 = (Device Control 3 / XOFF)
+020 = (Device Control 4)
+021 = (Negative Acknowledge)
+022 = (Synchronous Idle)
+023 = (End of Trans. Block)
+024 = (Cancel)
+025 = (End of Medium)
+026 = (Substitute)
+027 = (Escape)
+028 = (File Separator)
+029 = (Group Separator)
+030 = (Record Separator)
+031 = (Unit Separator)
+032 = (Space)
+033 = !
+034 = "
+035 = #
+036 = $
+037 = %
+038 = &
+039 = '
+040 = (
+041 = )
+042 = *
+043 = +
+044 = ,
+045 = -
+046 = .
+047 = /
+048 = 0
+049 = 1
+050 = 2
+051 = 3
+052 = 4
+053 = 5
+054 = 6
+055 = 7
+056 = 8
+057 = 9
+058 = :
+059 = ;
+060 = <
+061 = =
+062 = >
+063 = ?
+064 = @
+065 = A
+066 = B
+067 = C
+068 = D
+069 = E
+070 = F
+071 = G
+072 = H
+073 = I
+074 = J
+075 = K
+076 = L
+077 = M
+078 = N
+079 = O
+080 = P
+081 = Q
+082 = R
+083 = S
+084 = T
+085 = U
+086 = V
+087 = W
+088 = X
+089 = Y
+090 = Z
+091 = [
+092 = \
+093 = ]
+094 = ^
+095 = _
+096 = `
+097 = a
+098 = b
+099 = c
+100 = d
+101 = e
+102 = f
+103 = g
+104 = h
+105 = i
+106 = j
+107 = k
+108 = l
+109 = m
+110 = n
+111 = o
+112 = p
+113 = q
+114 = r
+115 = s
+116 = t
+117 = u
+118 = v
+119 = w
+120 = x
+121 = y
+122 = z
+123 = {
+124 = |
+125 = }
+126 = ~
+127 = (Delete)
+
+
+
+Geting integer value from each Character
+
+public class Student {
+ public static void main(String args[]){
+  
+  for( int wo='a';wo<='z';wo++){
+    System.out.println(wo);
+  }
+ 
+
+}
+
+}
+O/P:
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+122
+
+
+Task==6square pattern
+public class Student {
+ public static void main(String args[]){
+  
+  for(int i=0;i<=6;i++){
+    for(int j=0;j<=6;j++){
+      System.out.print("*");
+    }
+    System.out.println();
+  }
+}
+
+}
+
+O/P:
+*******
+*******
+*******
+*******
+*******
+*******

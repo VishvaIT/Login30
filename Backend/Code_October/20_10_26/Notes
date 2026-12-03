@@ -1,0 +1,9 @@
+Regular Expression (Regex)
+    in java are supported through the core java.util.regex package.
+    They provide a powerful way to validate date(like emails),search for patterns within the text , or replace substrings.
+    The API relies on a two step processusing two main classes : Pattern(the compliled blueprint of the regex) and Matcher(the engine that executes the search against your text).
+
+
+
+    Open souce Platform --- Rebular (https://rubular.com/) 
+          Used to check the matches with the given contrent

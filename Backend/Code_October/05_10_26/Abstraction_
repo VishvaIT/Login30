@@ -1,0 +1,32 @@
+Notes
+Abstraction in java is the object oriented programming(OOP) principle of hiding internal implementation details and exposing only the essential features to the user.
+It focuses on what an object does rather than how it does it ,simplifying system complexity and enhancing code flexibility.
+
+Eg : Bank money transfer using another atm card in another atm machine  it share only the required datails and visible the bank interconnection behind will not be visible
+
+
+Java Achievers abstraction through primary mechanism:
+    1.Abstract Classes(partial abstraction)
+    2.Interface (complete abstraction)
+
+    Hiding the iplementation details -- focus
+
+Used :
+  Code flexibility
+  Security
+
+Abstract Classes
+  Partial
+  Can have bot abstract (no body) and concrete
+  Can have instance variable(private,protected ,etc..)
+  A class can extend only one abstract class (extends)
+  Can have constructors (called via super())
+
+Interface
+  Full
+  Methods are implicity abstract(except default and static methods).
+  Variables are implicitly public sttaic final(constants).
+  A class can implement multiple interfaces
+  (implements).
+  Cannot have constructors.
+  

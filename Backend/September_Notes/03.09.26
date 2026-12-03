@@ -1,0 +1,169 @@
+Diff between for loop and for each loop
+   for loop :
+       Used to access the array based on index
+    for each loop :
+       Used to access the  direct values using temp variable
+
+Scanner ---- class ---used to get the user input --- predefined class
+    The java.util.Scanner class is a predefined utility in java used to break down and prase text input into premitive data types and string using regular expressions.
+
+    util -- package contains Scanner class
+
+    System.in --- read data directly from the files(in  -- input)
+
+    class name + variable === object == new object memory allocate 
+
+    Scanner Used to fetch the input and print them
+
+import java.util.Scanner;
+public class Student {
+ public static void main(String args[]){
+     Scanner s=new Scanner(System.in);
+     System.out.print("Enter a number : ");
+     int a=s.nextInt();
+     System.out.println("Input Value : "+a);
+ 
+  
+}
+}
+
+O/P:
+Enter a number : 5
+Input Value : 5
+
+Primitive datatypes
+
+import java.util.Scanner;
+public class Student {
+ public static void main(String args[]){
+     Scanner s=new Scanner(System.in);
+     System.out.print("Enter a number : ");
+     float a=s.nextFloat();
+     System.out.println("Input Value : "+a);
+ 
+  
+}
+}
+O/P:
+Enter a number : 5.5
+Input Value : 5.5
+
+
+import java.util.Scanner;
+public class Student {
+ public static void main(String args[]){
+     Scanner s=new Scanner(System.in);
+     System.out.print("Enter a number : ");
+     float a1=s.nextFloat();
+     System.out.print("Enter a number : ");
+     int a2=s.nextInt();
+     System.out.println("Input Value : "+a1 +" "+a2);
+ 
+  
+}
+}
+O/P:
+Enter a number : 4
+Enter a number : 1
+Input Value : 4.0 1
+
+Error should sbecause user given float value in int 
+
+Enter a number : 7
+Enter a number : 5.7
+Exception in thread "main" java.util.InputMismatchException
+        at java.base/java.util.Scanner.throwFor(Scanner.java:977)
+        at java.base/java.util.Scanner.next(Scanner.java:1632)
+        at java.base/java.util.Scanner.nextInt(Scanner.java:2297)
+        at java.base/java.util.Scanner.nextInt(Scanner.java:2251)
+        at Student.main(Student.java:8)
+
+
+For String input use next() or nextLine();
+
+import java.util.Scanner;
+public class Student {
+ public static void main(String args[]){
+   Scanner s=new Scanner(System.in);
+   System.out.print("Enter your name : ");
+   String name=s.next();
+   System.out.println("Hello "+name);
+
+  
+}
+}
+
+O/P:
+Enter your name : Senthuren
+Hello Senthuren
+
+
+
+next() -- single word
+nextLine -- full line
+
+ //next()
+import java.util.Scanner;
+public class Student {
+ public static void main(String args[]){
+   Scanner s=new Scanner(System.in);
+   System.out.print("Enter your name : ");
+   String name=s.next();
+   System.out.println("Hello "+name);
+
+  
+}
+}
+O/P:
+Enter your name : Senthura Vel
+Hello Senthura
+
+//nextLine()
+import java.util.Scanner;
+public class Student {
+ public static void main(String args[]){
+   Scanner s=new Scanner(System.in);
+   System.out.print("Enter your name : ");
+   String name=s.nextLine();
+   System.out.println("Hello "+name);
+
+  
+}
+}
+
+O/P:
+Enter your name : Senthura Vel
+Hello Senthura Vel
+
+public static void main(){}
+Every thing given inside the main method which is predefined and void(no return type)
+
+Task --- What is methods in java
+   a reusable block of code designed to perform a specific task.
+
+   • public: The access modifier that makes the method accessible from anywhere. The JVM must be able to access it from outside the class to run the program.
+
+    • static: Allows the JVM to call the main method without creating an instance (an object) of the class first. This saves memory and simplifies execution.
+
+    • void: The return type. It tells the compiler that the main method does not return any value back to the JVM once it finishes executing.
+
+    • main: The specific name that the JVM searches for as the default entry point.
+
+    • String[] args: The parameter list. It accepts an array of String arguments, allowing you to pass command-line arguments into your program when you run it from a terminal.
+
+
+
+return datatype
+
+  // The return type is 'int'. It MUST send back a whole number using 'return'.
+public int addNumbers(int a, int b) {
+    int sum = a + b;
+    return sum; // Handing the number back to the program
+}
+
+main -- not return (void)
+  // The return type is 'void'. It does not send any data back.
+public void printWelcomeMessage() {
+    System.out.println("Welcome to Java!");
+    // No 'return' statement is needed here
+}

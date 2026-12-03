@@ -1,0 +1,44 @@
+Application built in java(Web application -website)
+    opening on browser-websites
+
+    frontend - html,css,js and react(library
+    )
+    backend -java(SpringBoot-framework)--secure(Banking sector-mobile application built in java)
+
+    Banking sector is always in demand(Standard)--so java is popular
+
+    Database - Mysql(to organize data)
+
+    python -gaming (easy --> low security)
+
+    Oops - all language has it(security wise we can built easy secure and maintainance)
+    
+    code . ==> code(VScode) & .(all files) ==> Open
+
+    Installiation can be done in Extension in VScode
+
+    Extension -- java & extension Pack for java (install both)
+
+    install --- Prettier-Code formatter
+
+    Create folder --- src/ (/ not visible but it defines the path and src--source(code is wriiten inside it for backend))
+
+    src -- right click -- New java file ---class (because of java extension package install it shows class,enum ,interface etc..)--- top one input bar opens --- Can give name there for the creating class --- First letter should be always captial -- Enter (Setup for VScode) -- Students
+
+
+    To run java code ---- Need a Tool (JDK) -- install
+
+        Windows -- command prompt open -- (java --version) 
+        if java not recoginzed means --- jdk download (browser) -- windows -- x64 Installer (download click the link)
+
+        Downloads --- jdk --double click -- trust and click next --Install
+
+        public class Student {
+        public static void main(String args[]){
+            System.out.print("Welcome you everyone");
+        }
+        }
+
+    Run -- terminal output will be shown
+
+    cd src/ --- java Student.java 

@@ -1,0 +1,34 @@
+Pre defined class(scanner  already defined) and user defined class(user can defined)
+
+StringBuilder : Pre defined class
+     It is a mutable(can be modified) sequence of characters used to modify strings without creating new objects.
+    It is not thread safe
+    String objects are immutable
+
+
+Capacity:
+  Default contructor (new StringBuilder()) -- Sets an initial capacity of 16 characters
+  
+  String Parameter Constructor (new StringBuilder(String str))  -- Sets the capacity to 16+  str.length().
+
+  Explicit Capacity Constructor ( new StringBuilder (int capacity)) :
+     Allocates exactly the specified capacity you pass into the argument.
+
+//resizing - modify - memory allocate
+
+StringBuilder sb1=new StringBuilder();  //capacity = 16
+StringBuilder sb2=new StringBuilder("Hello");  //capacity = 16+5 21
+StringBuilder st3=new StringBuilder(50);
+//capacity = 50
+
+
+
+
+StringBuffer
+    Same as builder
+    but using place is different
+    It is thread safe sequence of characters -- index value doesnt alter during modification.
+
+
+Diff between String,StringBuffer and Stringbuilder  -- mutable,thread safe,....
+

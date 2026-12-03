@@ -1,0 +1,71 @@
+the final keyword is a non-access modifier used to restrict the user and prevent modification. It can be applied in three primary contexts: variables, methods, and classes
+
+1. Final Variables (Constants) -- When a variable is declared with the final keyword, its value cannot be reassigned once it has been initialized.
+
+  final int SPEED_LIMIT = 90;
+SPEED_LIMIT = 400; // Compilation Error: cannot assign a value to final variable
+
+• Initialization Rules: A final variable must be assigned a value exactly once. If it is declared without an initial value, it is called a blank final variable.
+	• Instance variables must be initialized either inline or inside the constructor.
+	• Static variables must be initialized either inline or inside a static block.
+• Object References: If a final variable points to an object, the reference cannot change (it cannot point to a new object). However, the internal state/properties of that object can still be modified.
+
+   final StringBuilder sb = new StringBuilder("Hello");
+        sb.append(" World"); // Allowed (modifying internal state)
+        sb = new StringBuilder("New"); // Compilation Error (reassigning reference)
+
+
+
+2. Final Methods (Prevent Overriding) --  When a method is declared as final, it cannot be overridden by subclasses. This is used when you want to lock down the exact implementation of a method so that no child class can alter its core logic.
+
+  class Parent {
+    final void display() {
+        System.out.println("Secure logic.");
+    }
+}
+
+class Child extends Parent {
+    // Compilation Error: display() in Child cannot override display() in Parent
+    void display() { 
+        System.out.println("Trying to override.");
+    }
+}
+
+
+3. Final Classes (Prevent Inheritance) --  final, it cannot be extended or inherited by any other class. This is commonly used for security or to create immutable classes. For example, Java's built-in java.lang.String and wrapper classes are final.
+
+     final class SecuritySystem {
+    // class contents
+}
+
+// Compilation Error: cannot inherit from final SecuritySystem
+class HackSystem extends SecuritySystem { 
+}
+
+
+
+Context	                       What it restricts	                                              Main Purpose
+Variable	              Prevents value reassignment / pointer changes	                      Creating constants
+Method	                  Prevents overriding by subclasses	                                  Preserving critical logic
+Class	                  Prevents inheritance / subclassing	                              Security and Immutability
+
+
+
+
+
+
+Finally
+  In Java, the finally block is a key component of exception handling used to execute important cleanup code, such as closing file streams, releasing database connections, or freeing up resources.
+
+  try {
+    // Code that might throw an exception
+   } 
+    catch (Exception e) {
+    // Code to handle the exception
+    }
+     finally {
+    // Cleanup code that ALWAYS runs
+    }
+
+    Finally -- will be executed even if try catch does not run  -- once manditory execute
+               No multiple finally 

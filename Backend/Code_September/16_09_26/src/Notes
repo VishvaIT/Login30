@@ -1,0 +1,22 @@
+Wrapper Class -- predefined class
+   A class whose object wraps or encapsulates a primary data type
+Primitive Data Type                  Wrapper class
+   byte                                 Byte
+   short                                Short
+   int                                  Integer
+   long                                 Long
+   float                                Float
+   double                               Double
+   char                                 Character
+   boolean                              Boolean
+
+
+   OOPS:
+     A programming paradigm(model) that organizes software design around object and classes rather than functions and logic.
+     It mirrors real - world entities to make code modular,scalable and reusable.
+
+    Four Pillars of OOPs:
+        Encapsulation
+        Abstraction
+        Inheritance
+        Polymorphism

@@ -1,0 +1,190 @@
+
+Data Types ---(Define the type of data) name,age... each requires different types of data
+ Data Types -- 2 Types
+    1.Premitive Data Type
+         a. Numeric DataType
+         b. Non-Numberic DataType
+    2.Non-Premitive Data type
+         a.String (stores a word or line)
+         b.Array (Collection of data(values)==>Single Type -- Multiple Data ) 
+         c.etc..
+  
+    a.Numberic 
+       1.Integer(whole number)
+
+          =>byte(1bits(8bits)--(-128 to 127))
+
+          =>short(2bytes(16bits)--(-32,768 to 32,767))
+
+          =>int (4 bytes(32 bits)--(-2#31 to 2#31-1)) #--power
+
+          =>long(8 bytes(64 bits) --- -2#63 to 2#63-1)---end mention l
+
+       2.Floating Point(doted values)
+
+          =>float (4 bytes (32 bits) --- Upto 7 decimal digits)
+
+          =>double (8 bytes (64 bits) --- Upto 15 decimal digits)
+
+    b.Non-Numeric DataType
+          =>Boolean(1 bit -- true or false)
+          =>char (2 bytes(16 bits) -- single character -- 'A' or 'a' or '1' or '@' or '$' etc..)
+
+
+    public class Student {
+    public static void main(String args[]){
+
+        byte num1=130; //Type mismatch: cannot convert from int to byte
+
+        short num2=123456; //Type mismatch: cannot convert from int to short
+        
+        int num3=12345677890;  //The literal 12345677890 of type int is out of range
+
+        long num4=12345678909876908769l; //The literal 12345678909876908769l of type long is out of range
+
+        float num5=12345678909876908769.0f; //The literal 12345678909876908769.0f of type float is out of range--last mention .f
+
+        double num6=12345678909876908769.0d; //The literal 12345678909876908769.0d of type double is out of range--last mention .d
+
+        char ch='AB'; //Type mismatch: cannot convert from String to char -- only single character is allowed
+
+        boolean flag=true; //boolean can only take true or false values
+
+        System.out.println("Byte value: " + num1);
+        System.out.println("Short value: " + num2);
+        System.out.println("Int value: " + num3);
+        System.out.println("Long value: " + num4);
+        System.out.println("Float value: " + num5);
+        System.out.println("Double value: " + num6);   
+        System.out.println("Char value: " + ch);
+        System.out.println("Boolean value: " + flag);
+        System.out.println("Data types are working fine.");
+      }
+    }
+
+    output:
+        Int value: 1234567780
+        Long value: 1234567890987690879
+        Float value: 1.2345679E19
+        Double value: 1.2345678909876908E19
+        Char value: A
+        Boolean value: true
+        Data types are working fine.
+
+
+        String name="I am Senthuren"; //string inside any type of data can be stored 
+        String num="9086";
+        System.out.println(name);
+        System.out.println(num);
+
+        int a=10 ,b=20;
+        // int a=10 ,b=20; -- 2 variables can be declared in single line
+        int sum=a+b;
+        System.out.println("Sum of a and b is: "+sum);
+
+        output:
+        Sum of a and b is: 30
+
+        int c=a;
+        //using one variable value to another variable(assignment operator(=))
+       System.out.println("Value of c is: "+c);
+       
+       output:
+       Value of c is: 10
+
+
+       Operators --(used to perform operations on variables(a) and values(10))
+       1. Arithmetic Operators
+          +  Addition
+          -  Subtraction
+          *  Multiplication
+          /  Division
+          %  Modulus (Remainder)
+
+          example:
+          int a=10 ,b=20;   
+          int sum=a+b;  //Addition
+          int sub=b-a;  //Subtraction
+          int mul=a*b;  //Multiplication
+
+
+       2.Unary Operators
+          ++  Increment
+          --  Decrement
+
+          example:
+          int a=10;
+          a++; //Increment
+          a--; //Decrement
+
+        3.Assignment Operators
+          =   Assignment
+          +=  Add and Assign
+          -=  Subtract and Assign
+          *=  Multiply and Assign
+          /=  Divide and Assign
+          %=  Modulus and Assign
+
+          example:
+          int a=10;
+          a+=5; //Add and Assign (a=a+5)
+          a-=3; //Subtract and Assign (a=a-3)
+
+
+        4.Relational Operators
+          ==  Equal to
+          !=  Not Equal to
+          >   Greater than
+          <   Less than
+          >=  Greater than or Equal to
+          <=  Less than or Equal to
+
+          Results in boolean value(true/false)
+
+          example:
+          int a=10 ,b=20;
+          boolean result1 = (a==b); //Equal to
+          boolean result2 = (a!=b); //Not Equal to
+          boolean result3 = (a>b);  //Greater than
+          boolean result4 = (a<b);  //Less than
+
+
+        5. Logical Operators
+          &&  Logical AND
+          ||  Logical OR
+          !   Logical NOT
+
+          example:
+          boolean result1 = (a>5 && b<30); //Logical AND
+          boolean result2 = (a<5 || b>30); //Logical OR
+          boolean result3 = !(a==b);       //Logical NOT  
+
+          if(a>5 && b<30){
+              System.out.println("Both conditions are true");
+          } else {
+              System.out.println("At least one condition is false");
+          }
+
+
+          6. Ternary Operator
+            ? :  Ternary Operator (Conditional Operator)
+            example:
+            int a=10 ,b=20;
+            int max = (a>b) ? a : b; //If a is greater than b, max is a; otherwise, max is b
+            System.out.println("Maximum value is: " + max);
+
+
+            7.Bitwise Operators
+              &  Bitwise AND
+              |  Bitwise OR 
+              ^  Bitwise XOR
+              ~  Bitwise NOT
+              << Left Shift
+              >> Right Shift    
+
+              example:
+              int a=5;  // Binary: 0101 
+              int b=3;  // Binary: 0011
+              int andResult = a & b; // Bitwise AND: 0001 (1)
+              int orResult = a | b;  // Bitwise OR: 0111 (  7)
+              int xorResult = a ^ b; // Bitwise XOR: 0110 (6)                               

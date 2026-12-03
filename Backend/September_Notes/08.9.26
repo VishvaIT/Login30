@@ -1,0 +1,112 @@
+Real time 2d use
+  Student marks
+  matrix calculation
+  Seat arrangement
+
+Methods
+  block of code can be called any place we required
+main === pre defined method == void == no return type
+static ==   static: Allows the JVM to call the main method without creating an instance (an object) of the class first. This saves memory and simplifies execution  (can be aaccesssed without object) == keyword === non access modifier used primarily for memory management
+
+
+public class Student {
+ //user defined method and called in main method
+  public static void display(){
+    System.out.println("Display method called...");
+  }
+  public static void data(){
+  System.out.println("Data method called...");
+}
+
+  public static void main(String[] args) {
+    System.out.println("Hello, World!");
+     data();
+    display();    // call the method
+  }
+}
+
+O/P:
+Hello, World!
+Data method called...
+Display method called...
+
+
+
+public static void main(String[] args)  == parameterized method 
+
+method should contains == ()
+
+//Before the main method some part of the code should be executed so the static {
+     //will be executed before main method
+     eg---Welcome message  / Database configured
+}
+
+//can use n number of static block but we use minimum
+
+public class Student {
+
+  static{
+    System.out.println("Static block executed");
+  }
+  static{
+    System.out.println("Static block executed 1");
+  }
+  public static void main(String[] args) {
+   System.out.println("Main method executed");
+  }
+}
+O/P:
+  Static block executed
+  Static block executed 1
+  Main method executed
+
+
+Interview Question ---> Why static block is used?
+     To executed the small block of code before the main method
+
+
+              Normal Method -- without static so we need to create object for that method
+
+
+user defined method 
+
+public class Student {
+
+  public void display() {
+    System.out.println("Display method executed");
+  }
+  public static void main(String[] args) {
+
+    //Student is used because the method is inside the Student class
+    //Student obj; -- is just a reference variable, it is not an object 
+    // when = and new keyword is used means that we are creating an object of the Student class and assigning it to the reference variable obj for memory allocation
+
+    Student obj =new Student();
+    obj.display();
+  }
+}
+
+O/P:
+Display method executed
+
+
+Task == create a data user defined method
+public class Student {
+  public void data(){
+    System.out.println("Data Method executed");
+  }
+  public static void main(String args[]){
+    Student obj =new Student();
+    obj.data();
+    
+  }
+}
+O/P:
+Data Method executed
+
+
+Flipkart and e-commerce website itself has only one main method
+
+Static method -- no need object creation
+Normal method -- need object creation
+Static block -- executes before main()

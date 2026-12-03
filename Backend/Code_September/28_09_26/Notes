@@ -1,0 +1,20 @@
+using OOPs the application is built to avoid the code reusability,security high and maintain
+The four pillars can be executed only with the help of class and objects
+Class inside variables and methods are accessed using limited object creation
+
+Java does not support the multiple and hybrid inheritance
+why?
+   Because one class cant have two extend classes
+
+Diagram image -- box represented class should use extends keyword
+
+Account number and name details(Banking) all the methods and workings are done on yester day class refer that 
+
+Direct access and modify not possible only can be done by setter and getter -- data hiding --- Encapsulation (each variable should have setter and getter )
+
+Coding --- yesday folder
+
+Mobile number should be used String not long because if some gap between 5 digits abroad number help by String
+
+
+getter -- avoid direct access pf variable instead use methods using return the variable -- secure

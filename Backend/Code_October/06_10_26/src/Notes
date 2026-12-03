@@ -1,0 +1,17 @@
+How to achieve multiple inheritance ?
+    Interface
+Whether it can achieve normal method - Interface ?
+   No
+Then how can the Interface achieve ?
+   Using default keyword  -- abstract method using ;
+
+
+Access Modifier :
+      Keywords used to set the visiblity and accessibility of classes,interface,variables,methods and constructors.
+        Eg :
+           private -- accesed inside the class only
+           default(no keyword) -- empty\Interface -- abstract method
+           protected
+           public  -- accesed anywhere in all classes
+
+override  define with example (banking)

@@ -1,0 +1,6 @@
+without try catch  -- finally cant be executed
+
+throw and throws are two completely different keywords used for exception handling. 
+    While throw is used to actuate or trigger an exception  -- used inside the method -- manual trigger
+
+    throws is used to declare that a method might throw an exception. -- method level share -- declared

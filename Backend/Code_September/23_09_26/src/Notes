@@ -1,0 +1,15 @@
+
+OOPs:
+  Innheritance == extends
+  Types:
+     Single
+     Multilevel
+     Hierarchical
+  //Not supported by java - use Interface
+     Multiple
+     Hybrid
+
+Single -- two class
+Multilevel --- three class (grandparent--parent--child) -- can create object only for child
+Hierarchical --- 
+     

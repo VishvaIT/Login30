@@ -1,0 +1,26 @@
+ java code can only be done inside the class {}
+    so public class Student where Student is User Defined
+    Inside This one main method
+    Inside main method printing Statement (Input)
+    jdk -- engine helps to run the human code coverts that 0 and 1 
+    System -- in System
+    out    -- from the system it is coming out
+    print  -- print (same line and next Line(println)-- means cursor will go to next line after the completion of the particular line)
+    Inside ("Hello World") -- double quotes to print the given input
+
+    jdk -- Java Development Kit (Engine open source)
+    Software package used to run,write and compile java programs
+    contains jre,jvm and development tool inside it
+    Compile(javac) == Kind of tool-- error in the code and if we run it shows compile time error(Syntax error)
+    before run it checks the code -- jdk
+    ; ==> Ending the statement
+    run == final we get output
+
+    JVM - Java Virtual Machine --- converts the source code(Human Code) into byte code and then execute
+    JRE - Java Runtime Environment --- (jvm(give the response of the jvm to jre) + libraries) ===> response of jvm and predefined(class,Main) codes(library) ===>it executes these both and gives to JDK
+    JDK - Java Development Kit  --- (JRE + Tools)== run the code
+
+
+    JVM - Reads and executes compiled Java bytecode
+    JRE - Runs your code 
+    JDK - Compilers and debuggers like javac and java.

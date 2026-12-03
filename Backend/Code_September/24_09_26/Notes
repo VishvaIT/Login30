@@ -1,0 +1,35 @@
+Inheritance
+   We are using to connect class for communication using extends (variables and methods) will be accessed using single object creation
+
+Single Inheritance ---- child and parent
+
+Multilevel Inheritance --- grandfather ,father and child
+
+Hierarchical Inheritance --- One parent and multiple children.
+
+Multiple Inheritance -- java doesnot support so we use Interace
+Two parent classes and one child class (both parent properties and variables are accesed on the child class -- eg : Parent a=90 & parent a=20;  so if in the child class we access a means it doesnt understand which a should be accessed) so indirectly it use the Interface
+
+Same variable at different class can be accessed
+
+public class A  extends C and B ---- single class cant access both classes
+
+Hybrid Inheritance --  Half part can be achieved remaining can be achieved -- need 100% achieved so we are using Interface
+
+
+
+                2.Encapsulation 
+
+ It is a fundamental Object oriented programming concept that bundles variables (data) and methods (behavior) into a single unit (a class) while restricting direct access to the objects internal state.
+
+ Data Hiding
+ It serves as a protective shield that prevents external code from directly manipulating an objects internal data 
+
+
+ How can be achieved 
+   1.Declare class Variables as private :
+         this ensures they cant be accessed or modified directly from outside the class.
+
+   2.Provide public getter(get from one class to another class) and setter(assign 100 to 200 the variable a) methods:
+           These method act as controlled access points to safely read or modify the private variables.
+           These getter and setter is used to accessing the private variables. 

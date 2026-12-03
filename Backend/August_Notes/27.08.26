@@ -1,0 +1,153 @@
+In class first letter should be Captial And file name and class name should be same
+Class can be userdefined or pre defined
+for loop ==index based start with 0 like address for the paricular storing element
+length == starts with 1
+
+index=3 (or) length=4
+
+Decrement in for loop
+public class Student {
+ public static void main(String args[]){
+  
+ for(int i=10;i>=0;i--){
+  System.out.println(i);
+ }
+}
+
+}
+O/P:
+5
+4
+3
+2
+1
+0 
+
+print(num +"Hello); ===> concatenation
+
+
+//int num=20+'a';
+
+int num=20+'a';
+ System.out.println(num); //Ascii values it takes---single quotes if double quotes error
+ O/P:
+ 117
+
+ public class Student {
+ public static void main(String args[]){
+ int num=20+'/';                  //Special symbols also takes in ascii value
+ System.out.println(num);
+ }
+
+}
+O/P:
+67
+
+
+patterns -- Two for loop used because one for row wise access and another for column access
+
+public class Student {
+ public static void main(String args[]){
+ for(int i=0;i<=6;i++){       //row control
+  for(int j=0;j<=i;j++){      //column control
+  System.out.print("* ");
+ }
+ System.out.println();      //jump to next row
+}
+}
+}
+
+O/P:
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+* * * * * * 
+
+Row access
+
+public class Student {
+ public static void main(String args[]){
+ for(int i=0;i<=6;i++){
+  for(int j=0;j<=i;j++){  
+  System.out.print(i+"");
+ }
+ System.out.println();
+}
+}
+}
+O/P:
+0
+11
+222
+3333
+44444
+555555
+6666666
+
+
+Column  access
+
+public class Student {
+ public static void main(String args[]){
+ for(int i=0;i<=6;i++){
+  for(int j=0;j<=i;j++){  
+  System.out.print(j+"");
+ }
+ System.out.println();
+}
+}
+}
+O/P:
+0
+01
+012
+0123
+01234
+012345
+0123456
+
+
+Task -- right side pyramid
+        inverse right   -- Nested for loop
+
+1.
+public class Student {
+ public static void main(String args[]){
+ for(int i=0;i<=5;i++){
+  for(int j=0;j<=i;j++){
+    System.out.print("* ");
+  }
+  System.out.println();
+ }
+}
+}
+
+O/P:
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+* * * * * * 
+
+2.Inverse 
+
+public class Student {
+ public static void main(String args[]){
+ for(int i=5;i>=0;i--){
+  for(int j=0;j<=i;j++){
+    System.out.print("* ");
+  }
+  System.out.println();
+ }
+}
+}
+O/P:
+* * * * * * 
+* * * * * 
+* * * * 
+* * * 
+* * 
+* 

@@ -1,0 +1,127 @@
+int x=20,y=40;
+    System.out.println(x>y);
+
+o/p:
+ false
+
+-------------------------------------------
+  int x=20,y=20;
+    System.out.println(x>=y);
+
+o/p:
+true
+
+--------------------------------------------
+    Logical Operator --- returns true or false
+
+Used to combine multiple boolean condition
+
+    int x=20;
+    String name="Senthuren";
+    //AND
+    System.out.println((x==20) &&(name=="Senthuren"));
+    //AND
+    System.out.println((x==20) && (name=="Ravanan"));
+    //OR
+    System.out.println((x==20) ||(name=="Ravanan"));
+    //NOT
+    System.out.println(!(x==20));
+
+O/p:
+    true
+    false
+    true
+    false
+
+--------------------------------------------------
+       CONDITIONAL STATEMENT
+1.if STATEMENT
+         int a=100;   
+   if(a==100){
+      System.out.println("found");
+    }
+
+    O/P:
+      found
+----------------------------------------------------
+2.if-else
+    
+     int a=100;   
+   if(a==10){
+      System.out.println("found");
+
+   }
+   else{
+      System.out.println("not found");
+   }
+  
+O/P:
+  not found
+
+-------------------------------------------------
+  float a=10.00001f;
+   if(a>10){
+      System.out.println("Hello");
+
+   }
+   else{
+      System.out.println("Hi");
+   }
+
+   O/P:
+     Hello
+
+---------------------------------------------------
+  Without else we can implement if 
+
+  if(){
+     ..can implement without else
+  }
+  but 
+  without if we cant implement else
+
+  else{
+    //cant implement without if
+  }
+
+----------------------------------------------------
+3.if-else-if Ladder --- used to check multiple condition
+
+  //checking the grade of student using else if ladder
+   //checking one by one condition and default condition is at the end
+ 
+ int source = 10;
+   if(source > 90){
+     System.out.println("Grade Is A");
+   } 
+   else if(source > 80){
+     System.out.println("Grade Is B");
+   } 
+   else if(source > 70){
+     System.out.println("Grade Is C");
+   } 
+   else if(source > 60){
+     System.out.println("Grade Is D");
+   } 
+   else {
+     System.out.println("Grade Is F");
+   }
+
+   O/P:
+   Grade Is F
+
+---------------------------------------------------
+int mark=70;
+   if(mark>90)
+      System.out.println("Grade A");
+   else if(mark>80)
+      System.out.println("Grade B");
+   else if(mark>70)
+      System.out.println("Grade C");
+   else
+      System.out.println("Average");
+
+O/P:
+ Average
+
+----------------------------------------------------

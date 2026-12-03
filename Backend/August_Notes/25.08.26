@@ -1,0 +1,181 @@
+        Switch Case --- One condition executes multiple Statements
+---Excutes one block of code from multiple option based on th value of an expression
+
+Syntax:
+  switch (args) {
+      case value:
+         
+         break;
+   
+      default:
+         break;
+   }
+
+-----------------------------------------
+With Declaration 
+
+int a = 3;
+   switch (a) {
+      case 1:{
+         System.out.println("Value of a is 1");
+         break;
+      }
+      case 2:{
+         System.out.println("Value of a is 2");
+         break;
+      }
+      case 3:{
+         System.out.println("Value of a is 3");
+         break;
+      }
+      case 4:{
+         System.out.println("Value of a is 4");
+         break;
+      }
+      default:{
+         System.out.println("Value of a is not 1, 2, 3 or 4");
+         break;
+      }
+   
+   }
+   O/P:
+   Value of a is 3
+
+----------------------------------------------
+int day = 2;
+switch (day) {
+    case 1: System.out.print("Mon ");
+    case 2: System.out.print("Tue ");
+    case 3: System.out.print("Wed ");
+            break;
+    default: System.out.print("Weekend");
+}
+
+O/P:
+Tue Wed 
+
+----------------------------------------------
+*
+ Floating-point numbers (double and float) and boolean variables are not allowed as switch expressions, leading to a compiler error
+
+----------------------------------------------
+//Without Declaration 
+
+switch (4) {
+      case 1:{
+         System.out.println("Value of a is 1");
+         break;
+      }
+      case 2:{
+         System.out.println("Value of a is 2");
+         break;
+      }
+      case 3:{
+         System.out.println("Value of a is 3");
+         break;
+      }
+      case 4:{
+         System.out.println("Value of a is 4");
+         break;
+      }
+      default:{
+         System.out.println("Value of a is not 1, 2, 3 or 4");
+         break;
+      }
+   
+   }
+
+O/P :
+Value of a is 4
+
+----------------------------------------------
+break -- predefined key word
+        used to break the code
+
+     //break is important to prevent fall through to the next case
+
+default --- will be print if no case are available or true
+
+
+----------------------------------------------
+ Based on Names
+
+ //Define and declaration both should be same
+
+  
+ String name = "John";
+   switch (name) {
+      case "Senthuren":{
+         System.out.println("Value of a is 1");
+         break;
+      }
+      case "Ravanan":{
+         System.out.println("Value of a is 2");
+         break;
+      }
+      case "Vish":{
+         System.out.println("Value of a is 3");
+         break;
+      }
+      case "Hennry":{
+         System.out.println("Value of a is 4");
+         break;
+         //break is important to prevent fall through to the next case
+      }
+      default:{
+         System.out.println("Value of a is not 1, 2, 3 or 4");
+         break;
+      }
+   
+   }
+
+   O/P :
+   Value of a is not 1, 2, 3 or 4
+ 
+   -------------------------------------------------- 
+              Looping Statement
+                While Loop
+public class Student {
+ public static void main(String args[]){
+
+   //while Loop -- a control flow statement that allows code to be executed repeatedly based on a given Boolean condition.
+
+   //because it checks the condition before entering the loop body.it is known as entry-controlled loop.
+   
+   //if the initial condition is false ,the code inside the loop will not run at all.
+
+   int num=0;
+   while(num<5){
+     System.out.println(num);
+     num++;       //incrementing the value of num by 1--postfix increment operator
+   }
+  }
+}
+
+O/P:
+0
+1
+2
+3
+4
+
+----------------------------------------------------
+int num=5;
+   while(num>0){
+     System.out.println(num);
+     num--;      
+   }
+
+O/P:
+5
+4
+3
+2
+1
+
+------------------------------------------------------
+if without increment/decrement operator inside means it becomes infinite Loop.
+
+------------------------------------------------------
+Task --- using while loop do the real life problem
+

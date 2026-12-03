@@ -1,0 +1,14 @@
+Control Accesing -- accessing the variable using methods -- setter and getter -- private variable -- accessed through those methods (access--getter and modify--setter)
+
+             Polymorphism
+    It is a core OOPs concept that allows a single entity(such as a method ,interface or object) to take multiple forms.
+    It enables you to perform a single action in differnt ways,making your code highly flexible,reusable and maintainable.
+    One method acts on many way
+
+Two types:
+   1.Compile-Time (Static) Polymorphism  (or) Method Overloading -- not requires inheritance concept 
+   2.Runtime (Dynamic) Polymorphism (or) Method Overriding -- requires inheritance concept
+
+Compile time error --- shows during the typing on the vscode(compilation)
+
+Run time error --- shows on the terminal after run(execution)

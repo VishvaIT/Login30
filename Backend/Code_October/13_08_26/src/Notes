@@ -1,0 +1,47 @@
+Checked Exceptions: Checked by the compiler and must be caught or declared using throws. Examples include IOException and ClassNotFoundException.
+
+Unchecked Exceptions: Subclasses of RuntimeException that do not require explicit handling or declaration. Examples include NullPointerException and NumberFormatException.
+
+
+
+
+can be handled by try and catch block
+
+• try block: Encloses the risky code that might throw an error. Java monitors this block during execution.
+• catch block: Executes only if an error occurs inside the matching try block. It captures the error object so you can handle it safely (e.g., logging an error message).
+
+Syntax :
+   try {
+        int result = 10 / 0; 
+        // Risky code: throws ArithmeticException
+       }
+   catch (ArithmeticException e) {
+    System.out.println("Cannot divide by zero!"); 
+    // Handles the error safely
+   }
+
+
+
+1. Common Checked Exceptions (Compile-Time)
+
+• IOException: Fails when an input/output operation (like reading a file or network stream) is interrupted or fails.
+
+• FileNotFoundException: Fails when a program tries to access a file on the disk that does not exist.
+
+• SQLException: Fails when there is an error interacting with a database (like a bad SQL query or lost database connection).
+
+• ClassNotFoundException: Fails when the Java Virtual Machine (JVM) tries to load a specific class by its string name but cannot find it.
+
+• InterruptedException: Fails when a thread that is actively sleeping, waiting, or paused is suddenly woken up or interrupted by another thread.
+
+2. Common Unchecked Exceptions (Runtime / Logic Errors)
+
+• NullPointerException: Fails when your code tries to use or call a method on an object variable that points to null (nothing).
+
+• ArithmeticException: Fails when an invalid mathematical calculation occurs, most commonly dividing an integer by zero.
+
+• ArrayIndexOutOfBoundsException: Fails when code tries to access an array slot using an index number that is negative or greater than the array's size.
+
+• IllegalArgumentException: Fails when a method receives a value or argument that is improper or out of bounds (e.g., passing a negative age).
+
+• NumberFormatException: Fails when code tries to convert a text string into a number, but the string contains letters (e.g., converting "abc" to an integer).
